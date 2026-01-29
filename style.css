@@ -1,0 +1,15 @@
+h1{
+    color:#F596AA;
+    font-size:40px;
+}
+h1:hover{
+    color:aqua;
+    font-size:45px;
+}
+a:active{
+    color:blueviolet;
+}
+.pink{
+    color:#F596AA
+
+}
